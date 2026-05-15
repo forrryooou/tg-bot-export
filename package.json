@@ -1,0 +1,25 @@
+{
+  "name": "tg-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start:prod": "node dist/index.js"
+  },
+  "dependencies": {
+    "@replit/connectors-sdk": "^0.4.0",
+    "dotenv": "^17.4.2",
+    "google-auth-library": "^10.6.2",
+    "googleapis": "^171.4.0",
+    "openai": "^6.34.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.0"
+  }
+}
